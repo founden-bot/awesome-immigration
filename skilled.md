@@ -261,12 +261,14 @@ Industry, who possess professional experience and technical skills.
 - Length of Stay: Permanently
 - [Eligibility Criteria](https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1)
 - [EB-1A Self-Assessment Tool](https://visacanvas.com/) - AI-powered tool to evaluate your profile against all 10 USCIS extraordinary ability criteria
+- [Independent Citation & Peer-Review Checker (Frontier)](https://frontierresearch.co/eb1a-niw-citations) - Free OpenAlex & ORCID tool separating independent citations from self and co-author citations and verifying peer-review journal selectivity for EB-1A & O-1A filings
 
 #### [Employment-Based Immigration: Second Preference EB-2 NIW](https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2)
 
 - Intro: The National Interest Waiver (NIW) is a subcategory of the EB-2 visa that allows applicants to self-petition without a job offer or labor certification if their work is deemed to be in the national interest of the United States. Applicants must hold an advanced degree or demonstrate exceptional ability.
 - Length of Stay: Permanently
 - [Eligibility Info](https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2)
+- [NIW Independent Citation & 2026 AAO Guide (Frontier)](https://frontierresearch.co/check/citations?purpose=petition) - Free co-author-excluded independent citation count, field percentiles, and primary-source 2026 AAO endeavor decisions
 
 #### [Employment-Based Immigration: Third Preference EB-3](https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-third-preference-eb-3)
 
